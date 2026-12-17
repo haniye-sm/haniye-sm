@@ -1,12 +1,15 @@
 #  Haniye Safraei Moghadam   
-**👩‍🎓 IT Graduate | 🛠️ Data Enthusiast | 🚀 Lifelong Learner**  
+**👩‍🎓 IT Graduate | 🛠️ SQLSERVER | 🚀 Lifelong Learner**  
 
-Hi there! I’m Haniye, an IT graduate passionate about **data and analytics**. I enjoy working with tools like **SQL Server** and **Power BI**, and I’m currently diving into the exciting world of **Python programming**.  
+Hi there! I’m Haniye, an IT graduate passionate about **data and analytics**. I enjoy working with tools like **SQL Server** and **Power BI**.
+Currently, I am focused on growing my skills in Data Engineering and Business Intelligence, with a particular interest in data management, SQL development, and data visualization.
 
-### 🛠️ What I Work On:  
-- 📊 **Data Analysis & Visualization**  
-- 🗄️ **Database Design & Management**  
-- 🧩 **Exploring Python for data projects**  
+
+- ### 🛠️ What I Work On:
+- 🗄️ **SQL Server & Database Management**
+- 🔍 **SQL Query Development & Optimization**
+- 📊 **Power BI & Data Visualization**
+- 🐍 **Learning Python for Data Analysis**
 
 ---
 
@@ -18,8 +21,7 @@ Hi there! I’m Haniye, an IT graduate passionate about **data and analytics**. 
 ---
 
 ### 💡  
-- 🔭 I’m improving my Python skills every day!  
-- 🌱 I love exploring how data can solve real-world problems.  
+- 🔭 I love exploring how data can solve real-world problems.  
 
 ---
 **📫 How to reach me: hsmoghadamg@gmail.com**
