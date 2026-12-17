@@ -15,7 +15,7 @@ Currently, I am focused on growing my skills in Data Engineering and Business In
 
 ### 🌟 Featured Projects:  
 - 📊 **[SQL Server](https://github.com/haniye-sm/SQL-SERVER)** 
-- 📈 **[Power BI Dashboard]():** Visual analytics for employee data.  
+- 📈 **[Power BI Dashboard](https://github.com/haniye-sm/HR-Analysis):** Visual analytics for employee data.  
 - 🌐 **[Personal Website](https://github.com/haniye-sm/WordPress-Website):** A WordPress site showcasing creative work.  
 
 ---
