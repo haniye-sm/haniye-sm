@@ -1,5 +1,5 @@
 #  Haniye Safraei Moghadam   
-**👩‍🎓 IT Graduate | 🛠️ SQLSERVER | 🚀 Lifelong Learner**  
+**👩‍🎓 IT Graduate | 🛠️ SQL SERVER | 🚀 Lifelong Learner**  
 
 Hi there! I’m Haniye, an IT graduate passionate about **data and analytics**. I enjoy working with tools like **SQL Server** and **Power BI**.
 Currently, I am focused on growing my skills in Data Engineering and Business Intelligence, with a particular interest in data management, SQL development, and data visualization.
